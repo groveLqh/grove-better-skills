@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "skills": [
     {
+      "name": "wuming-ontology",
+      "description": "检索 Palantir Foundry 本体文档，根据业务材料梳理本体并输出 OWL Turtle 和离线 HTML。",
+      "repository": "https://github.com/chujianyun/wuming-ontology",
+      "record": "third-party-skills/wuming-ontology.md",
+      "entry": "SKILL.md",
+      "tags": ["本体", "ontology", "Palantir", "RepoWiki", "OWL", "Turtle"],
+      "recommendedFor": ["从老系统文档提取对象、属性、关系和约束", "校验已有 TTL 并生成离线可视化供业务人员核对"],
+      "relationshipToFirstPartySkills": "供 skill-recommender 在业务本体建模和可视化场景中推荐。",
+      "installable": true,
+      "installCommand": "git clone https://github.com/chujianyun/wuming-ontology.git ~/.codex/skills/wuming-ontology"
+    },
+    {
       "name": "native-feel-cross-platform-desktop",
       "description": "Architecture and audit guidance for cross-platform desktop apps that must feel native across macOS and Windows, covering native shell boundaries, system WebView usage, typed IPC, memory trade-offs, and native-feel conventions.",
       "repository": "https://github.com/yetone/native-feel-skill",
